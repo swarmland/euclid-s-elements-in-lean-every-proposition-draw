@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book I.5 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main>
+  <article>
+    <section>
+      <small>Book I · Proposition 5</small>
+      <h1>The isosceles triangle</h1>
+      <blockquote>In isosceles triangles the angles at the base are equal to one another, and, if the equal straight lines be produced further; the angles under the base will be equal to one another.</blockquote>
+      <small><a href="https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/Euclid_ETexts/EuclidBookI_Heath1908/EuclidBookIProp05_Heath1908.php">T. L. Heath’s translation (1908)</a></small>
+      <p>AB and AC have equal lengths. The interior angles at B and C are therefore equal. Extend AB to D and AC to E. Each angle under the base supplements the interior angle beside it, so the exterior angles are equal too.</p>
+      <a href="../Euclid/BookI/Prop05.lean">Read the Lean proof</a>
+    </section>
+    <figure>
+      <svg id="diagram" role="img" aria-label="Isosceles triangle ABC, extended through B to D and through C to E"></svg>
+      <figcaption>
+        <h2>Vary the triangle and its extensions</h2>
+        <fieldset aria-label="Construction controls"></fieldset>
+        <output></output>
+      </figcaption>
+    </figure>
+  </article>
+  <nav><a href="4.html">← Proposition 4</a></nav>
+</main>
+<script type="module" src="isosceles.js"></script>
+</html>
