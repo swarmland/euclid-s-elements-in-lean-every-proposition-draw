@@ -61,3 +61,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 27](book-i/27.html) — Recognize parallels from alternate angles.
 
 [Proposition 28](book-i/28.html) — Recognize parallels in two ways.
+
+[Proposition 29](book-i/29.html) — Read angles along parallel lines.
