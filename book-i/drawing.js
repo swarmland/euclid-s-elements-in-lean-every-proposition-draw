@@ -46,3 +46,6 @@ export function arc(vertex,p,q,radius,color) {
 export function report(text) {
   document.querySelector("output").textContent=text;
 }
+export function circle([x,y],radius) {
+  element("circle",{cx:x,cy:y,r:radius,fill:"none",stroke:"#80a99a"});
+}
