@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book I.21 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main>
+  <article>
+    <section>
+      <small>Book I · Proposition 21</small>
+      <h1>An interior apex</h1>
+      <blockquote>If on one of the sides of a triangle, from its extremities, there be constructed two straight lines meeting within the triangle, the straight lines so constructed will be less than the remaining two sides of the triangle, but will contain a greater angle.</blockquote>
+      <small><a href="https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/Euclid_ETexts/EuclidBookI_Heath1908/EuclidBookIProp21_Heath1908.php">T. L. Heath’s translation (1908)</a></small>
+      <p>Move E along AC and D along BE. This reaches every point strictly inside ABC. Compare the two paths from B to C and the angles at their apexes. The route through D is shorter, although its angle is larger.</p>
+      <a href="../Euclid/BookI/Prop21.lean">Read the Lean proof</a>
+    </section>
+    <figure>
+      <svg id="diagram" role="img" aria-label="Outer triangle ABC and the two inner segments BD and DC, with BD extended to E on AC"></svg>
+      <figcaption>
+        <h2>Move the interior point</h2>
+        <fieldset aria-label="Construction controls"></fieldset>
+        <output></output>
+      </figcaption>
+    </figure>
+  </article>
+  <nav><a href="20.html">← Proposition 20</a></nav>
+</main>
+<script type="module" src="interior-apex.js"></script>
+</html>

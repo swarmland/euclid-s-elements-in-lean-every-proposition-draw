@@ -45,3 +45,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 19](book-i/19.html) — The larger angle.
 
 [Proposition 20](book-i/20.html) — The triangle inequalities.
+
+[Proposition 21](book-i/21.html) — An interior apex.
