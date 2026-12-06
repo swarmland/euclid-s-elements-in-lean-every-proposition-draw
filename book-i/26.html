@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book I.26 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main>
+  <article>
+    <section>
+      <small>Book I · Proposition 26</small>
+      <h1>Determine a triangle from two angles and one side</h1>
+      <blockquote>If two triangles have the two angles equal to two angles respectively, and one side equal to one side, namely, either the side adjoining the equal angles, or that subtending one of the equal angles, they will also have the remaining sides equal to the remaining sides and the remaining angle to the remaining angle.</blockquote>
+      <small><a href="https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/Euclid_ETexts/EuclidBookI_Heath1908/EuclidBookIProp26_Heath1908.php">T. L. Heath’s translation (1908)</a></small>
+      <p>Choose which pair of sides has the given length. The angles at B and C determine the shape, and the selected side sets its scale. The reflected triangle shows the same measurements in a different orientation.</p>
+      <a href="../Euclid/BookI/Prop26.lean">Read the Lean proof</a>
+    </section>
+    <figure>
+      <svg id="diagram" role="img" aria-label="Corresponding triangles ABC and DEF with two given angles"></svg>
+      <figcaption>
+        <h2>Choose the known angles and side</h2>
+        <fieldset aria-label="Construction controls"></fieldset>
+        <label>Given side <select id="side"><option>BC</option><option>CA</option><option>AB</option></select></label>
+        <output></output>
+      </figcaption>
+    </figure>
+  </article>
+  <nav><a href="25.html">← Proposition 25</a></nav>
+</main>
+<script type="module" src="two-angle-congruence.js"></script>
+</html>
