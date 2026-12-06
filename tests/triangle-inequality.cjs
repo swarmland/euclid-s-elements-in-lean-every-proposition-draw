@@ -5,7 +5,7 @@ testConstruction(20,"In any triangle two sides taken together in any manner are 
   async function all(flat){
     const pts=await positions();
     for(const side of ["BC","CA","AB"]){
-      await page.getByLabel("Direct side").selectOption(side);
+      await page.getByRole("combobox", {name:/Direct side/}).selectOption(side);
       const [p,r]=side,q=[..."ABC"].find(n=>!side.includes(n));
       const direct=length(pts[p],pts[r]),sum=length(pts[p],pts[q])+length(pts[q],pts[r]);
       if(flat && q==="A")assert.ok(Math.abs(sum-direct)<1e-6);else assert.ok(sum>direct);
