@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book I.23 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main>
+  <article>
+    <section>
+      <small>Book I · Proposition 23</small>
+      <h1>Copy an angle onto a given ray</h1>
+      <blockquote>On a given straight line and at a point on it to construct a rectilineal angle equal to a given rectilineal angle.</blockquote>
+      <small><a href="https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/Euclid_ETexts/EuclidBookI_Heath1908/EuclidBookIProp23_Heath1908.php">T. L. Heath’s translation (1908)</a></small>
+      <p>Set F on ray AB at distance CD from A. Heath locates G by matching AG to CE and FG to DE. The two triangles then have three equal sides. The Lean proof constructs a witness by rotating the direction of AB through the given angle.</p>
+      <a href="../Euclid/BookI/Prop23.lean">Read the Lean proof</a>
+    </section>
+    <figure>
+      <svg id="diagram" role="img" aria-label="An angle DCE and its copy FAG on ray AB"></svg>
+      <figcaption>
+        <h2>Turn the ray and change the source angle</h2>
+        <fieldset aria-label="Construction controls"></fieldset>
+        <output></output>
+      </figcaption>
+    </figure>
+  </article>
+  <nav><a href="22.html">← Proposition 22</a></nav>
+</main>
+<script type="module" src="copy-angle.js"></script>
+</html>
