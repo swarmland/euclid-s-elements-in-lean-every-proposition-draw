@@ -3,6 +3,8 @@ Euclid's Elements in Lean, every proposition drawn: A browsable Euclid pairing H
 
 ## Book I
 
+[Browse all 48 propositions](book-i/contents.html).
+
 [Proposition 1](index.html) constructs an equilateral triangle on a given segment.
 Run `python3 -m http.server` in the repository and open the printed address to explore the construction.
 
@@ -103,6 +105,8 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 48](book-i/48.html) — Recover a right angle from the three squares.
 
 ## Book II
+
+[Browse all fourteen propositions](book-ii/contents.html).
 
 [Proposition II.1](book-ii/1.html) — Partition a rectangle into strips.
 
