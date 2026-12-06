@@ -1,6 +1,6 @@
 # Book I verification
 
-Reviewed proof tree: `dd9e28e6052de5af11e90a4f23aaea53e67392a8` on `swarm/book-i-48`. The report commit adds documentation. The check used a fresh HTTPS clone, Lean 4.26.0, the committed Lake manifest and cached dependency packages. No Euclid compilation products were copied into the clone.
+Reviewed proof tree: `6a089e21bae17f93606295118e0b00d816de1b71` on `swarm/book-i-48`. The report commit adds documentation. The check used a fresh HTTPS clone, Lean 4.26.0, the committed Lake manifest and cached dependency packages. No Euclid compilation products were copied into the clone.
 
 **No custom axioms and no Euclid-axiom system were introduced.** These are proofs in a real Cartesian model of Euclidean geometry using mathlib. The constructions establish existence in that model. This is different from deriving the propositions in order using only Euclid’s postulates, or certifying a straightedge-and-compass program.
 
@@ -12,7 +12,7 @@ Run in Bash with Elan installed. The cache step obtains dependency compilation p
 set -eu
 git clone --branch swarm/book-i-48 https://github.com/swarmland/euclid-s-elements-in-lean-every-proposition-draw.git euclid-audit
 cd euclid-audit
-git checkout --detach dd9e28e6052de5af11e90a4f23aaea53e67392a8
+git checkout --detach 6a089e21bae17f93606295118e0b00d816de1b71
 lake exe cache get
 lake build
 # Search the entire tracked text tree, including documentation, tests and workflows.
@@ -30,15 +30,25 @@ fi
   for n in $(seq 1 48); do printf '#print axioms Euclid.BookI.prop%02d\n' "$n"; done
   echo '#print axioms Euclid.BookI.prop33_affine'
   echo '#print axioms Euclid.BookI.construct_triangle_of_lengths'
+  echo '#print axioms Euclid.BookI.polygonArea_fan'
+  echo '#print axioms Euclid.BookI.polygonArea_eq_triangle_fan'
 } | lake env lean --stdin > axioms.log
 cat axioms.log
+python3 - <<'PYTHON'
+from pathlib import Path
+names = [f'prop{i:02d}' for i in range(1, 49)]
+names += ['prop33_affine', 'construct_triangle_of_lengths',
+          'polygonArea_fan', 'polygonArea_eq_triangle_fan']
+expected = [f"'Euclid.BookI.{n}' depends on axioms: [propext, Classical.choice, Quot.sound]" for n in names]
+assert Path('axioms.log').read_text().splitlines() == expected
+PYTHON
 ```
 
 The text search covers the tracked repository. Downloaded dependencies, Git metadata and generated build products are outside that corpus. The kernel dependency inspection follows imported constants transitively, including mathlib.
 
 ## Observed results
 
-The fresh build exited 0 with `Build completed successfully (2461 jobs).` Both tracked-tree searches exited 1 with zero matches. The kernel command exited 0 and reported the following for every numbered theorem.
+The fresh build exited 0 with `Build completed successfully (2462 jobs).` Both tracked-tree searches exited 1 with zero matches. The kernel command exited 0 and reported the following for every numbered theorem.
 
 ```text
 'Euclid.BookI.prop01' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -91,6 +101,8 @@ The fresh build exited 0 with `Build completed successfully (2461 jobs).` Both t
 'Euclid.BookI.prop48' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Euclid.BookI.prop33_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Euclid.BookI.construct_triangle_of_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.polygonArea_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.polygonArea_eq_triangle_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 ## Statement review
@@ -143,7 +155,7 @@ The table compares the exported theorem signature with the Heath enunciation on 
 | 42 | On the prescribed rays a nonzero second edge retains the angle and makes the target triangle area. Its two edge vectors determine the parallelogram. |
 | 43 | The two off-diagonal complements have equal area. The diagonal division is parameterized by the same fraction in both edge directions. |
 | 44 | The given segment stays fixed; the adjacent vertex realizes both a separately prescribed angle and the triangle’s area. |
-| 45 | The witness realizes the prescribed angle and the unsigned shoelace area of a finite cyclic boundary. The geometric interpretation assumes a simple polygon in boundary order. The theorem uses the shoelace definition directly and does not prove its equivalence with a separate polygon-measure construction. |
+| 45 | The witness realizes the prescribed angle and the unsigned shoelace area of a finite cyclic boundary. The geometric interpretation assumes a simple polygon in boundary order. The checked fan lemmas identify this area with an oriented triangle sum about any center. For consistently oriented wedges, it is the sum of ordinary unsigned Book I triangle areas. Equivalence with a measure of the enclosed set for every simple polygon remains outside the proof. |
 | 46 | Constructs two vertices, certifies three further side lengths against AB, all four right angles, and area AB². |
 | 47 | The right-angle hypothesis yields equality of the hypotenuse square area with the sum of the leg-square areas, using the square-area definition from I.46. |
 | 48 | Conversely, equality of those square areas implies that the included angle is π/2. |
