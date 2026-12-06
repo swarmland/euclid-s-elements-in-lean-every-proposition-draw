@@ -107,3 +107,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition II.1](book-ii/1.html) — Partition a rectangle into strips.
 
 [Proposition II.2](book-ii/2.html) — Cut a square into two rectangles.
+
+[Proposition II.3](book-ii/3.html) — Find the square on one part of a cut line.
