@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book I.17 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main>
+  <article>
+    <section>
+      <small>Book I · Proposition 17</small>
+      <h1>Two angles of a triangle</h1>
+      <blockquote>In any triangle two angles taken together in any manner are less than two right angles.</blockquote>
+      <small><a href="https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/Euclid_ETexts/EuclidBookI_Heath1908/EuclidBookIProp17_Heath1908.php">T. L. Heath’s translation (1908)</a></small>
+      <p>Select any pair of angles. Their sum falls short of a straight angle by the positive angle at the third vertex. Move A to change the size of that difference.</p>
+      <a href="../Euclid/BookI/Prop17.lean">Read the Lean proof</a>
+    </section>
+    <figure>
+      <svg id="diagram" role="img" aria-label="A triangle with two selected interior angles highlighted"></svg>
+      <figcaption>
+        <h2>Choose the angles to add</h2>
+        <fieldset aria-label="Construction controls"></fieldset>
+        <label>Angle pair <select id="pair"><option>AB</option><option>BC</option><option>CA</option></select></label>
+        <output></output>
+      </figcaption>
+    </figure>
+  </article>
+  <nav><a href="16.html">← Proposition 16</a></nav>
+</main>
+<script type="module" src="two-angles.js"></script>
+</html>
