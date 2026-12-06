@@ -67,3 +67,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 30](book-i/30.html) — Compare parallels to a common line.
 
 [Proposition 31](book-i/31.html) — Draw a parallel through a point.
+
+[Proposition 32](book-i/32.html) — Measure the exterior angle and the triangle sum.
