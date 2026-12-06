@@ -49,3 +49,4 @@ import Euclid.BookI.Prop48
 import Euclid.BookII.Prop01
 import Euclid.BookII.Prop02
 import Euclid.BookII.Prop03
+import Euclid.BookII.Prop04
