@@ -12,7 +12,7 @@ theorem length_extension (d p : Point) (t : ℝ) (ht : 0 ≤ t) :
   unfold length extendRay
   dsimp
   calc
-    _ = Real.sqrt (t^2 * ((d.1-p.1)^2 + (d.2-p.2)^2)) := by congr 1 <;> ring
+    _ = Real.sqrt (t^2 * ((d.1-p.1)^2 + (d.2-p.2)^2)) := by congr 1; ring
     _ = _ := by rw [Real.sqrt_mul (sq_nonneg t), Real.sqrt_sq ht]
 
 theorem length_pos (a b : Point) (h : a ≠ b) : 0 < length a b := by
