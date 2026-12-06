@@ -83,3 +83,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 38](book-i/38.html) — Compare triangles on different equal bases.
 
 [Proposition 39](book-i/39.html) — Recover the apex parallel from equal areas.
+
+[Proposition 40](book-i/40.html) — Find the parallel through equal-area apexes.
