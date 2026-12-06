@@ -16,7 +16,7 @@ theorem prop03 (a b p q : Point) (hpq : p ≠ q) (hshort : length p q < length a
   · unfold length
     dsimp
     calc
-      _ = Real.sqrt (t^2 * ((b.1-a.1)^2 + (b.2-a.2)^2)) := by congr 1 <;> ring
+      _ = Real.sqrt (t^2 * ((b.1-a.1)^2 + (b.2-a.2)^2)) := by congr 1; ring
       _ = t * length a b := by rw [Real.sqrt_mul (sq_nonneg t), Real.sqrt_sq ht.le]; rfl
       _ = length p q := (div_mul_cancel₀ _ hs.ne').trans hd
 
