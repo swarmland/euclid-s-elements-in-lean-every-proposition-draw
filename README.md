@@ -125,3 +125,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition II.10](book-ii/10.html) — Squares on an extended bisected line.
 
 [Proposition II.11](book-ii/11.html) — Divide a line in extreme and mean ratio.
+
+[Proposition II.12](book-ii/12.html) — The square opposite an obtuse angle.
