@@ -1,6 +1,6 @@
 # Book I verification
 
-Reviewed proof tree: `6de6f432d4aad6b1f1f8f9b7ab7eb21742f51d1d` on `swarm/book-i-strict-33`. The report commit adds documentation. The check used a fresh HTTPS clone, Lean 4.26.0, the committed Lake manifest and cached dependency packages. No Euclid compilation products were copied into the clone.
+Reviewed proof tree: `dd9e28e6052de5af11e90a4f23aaea53e67392a8` on `swarm/book-i-48`. The report commit adds documentation. The check used a fresh HTTPS clone, Lean 4.26.0, the committed Lake manifest and cached dependency packages. No Euclid compilation products were copied into the clone.
 
 **No custom axioms and no Euclid-axiom system were introduced.** These are proofs in a real Cartesian model of Euclidean geometry using mathlib. The constructions establish existence in that model. This is different from deriving the propositions in order using only Euclid’s postulates, or certifying a straightedge-and-compass program.
 
@@ -10,9 +10,9 @@ Run in Bash with Elan installed. The cache step obtains dependency compilation p
 
 ```bash
 set -eu
-git clone --branch swarm/book-i-strict-33 https://github.com/swarmland/euclid-s-elements-in-lean-every-proposition-draw.git euclid-audit
+git clone --branch swarm/book-i-48 https://github.com/swarmland/euclid-s-elements-in-lean-every-proposition-draw.git euclid-audit
 cd euclid-audit
-git checkout --detach 6de6f432d4aad6b1f1f8f9b7ab7eb21742f51d1d
+git checkout --detach dd9e28e6052de5af11e90a4f23aaea53e67392a8
 lake exe cache get
 lake build
 # Search the entire tracked text tree, including documentation, tests and workflows.
@@ -29,6 +29,7 @@ fi
   echo 'import Euclid'
   for n in $(seq 1 48); do printf '#print axioms Euclid.BookI.prop%02d\n' "$n"; done
   echo '#print axioms Euclid.BookI.prop33_affine'
+  echo '#print axioms Euclid.BookI.construct_triangle_of_lengths'
 } | lake env lean --stdin > axioms.log
 cat axioms.log
 ```
@@ -89,6 +90,7 @@ The fresh build exited 0 with `Build completed successfully (2461 jobs).` Both t
 'Euclid.BookI.prop47' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Euclid.BookI.prop48' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Euclid.BookI.prop33_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.construct_triangle_of_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 ## Statement review
@@ -118,7 +120,7 @@ The table compares the exported theorem signature with the Heath enunciation on 
 | 19 | The opposite-angle inequality implies the strict side inequality. |
 | 20 | All three strict triangle inequalities hold for a noncollinear triangle. |
 | 21 | An interior point on a segment from B to the open opposite edge yields both the shorter two-leg path and the larger included angle. The incidence witness encodes strict interior. |
-| 22 | Constructs a noncollinear triangle realizing three prescribed positive lengths under **all three** strict inequalities. Necessity is established in I.20 for the Euclidean plane; I.22 itself is the sufficiency implication in the coordinate model, not an if-and-only-if theorem. |
+| 22 | For three prescribed positive lengths, all three strict inequalities hold if and only if three points realize those lengths with positive signed triangle area. The forward direction constructs the vertices. The converse proves each inequality in the same coordinate metric. |
 | 23 | On the specified ray AB a second nonzero ray makes the given angle. |
 | 24 | For matching arms, a larger included angle implies a larger base. |
 | 25 | For matching arms, a larger base implies a larger included angle. |
