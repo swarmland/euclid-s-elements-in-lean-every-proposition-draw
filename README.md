@@ -9,3 +9,5 @@ Run `python3 -m http.server` in the repository and open the printed address to e
 With Elan installed, run `lake exe cache get` and `lake build` to check the Lean proof.
 
 [Proposition 2](book-i/2.html) transfers a given length to a chosen endpoint.
+
+[Proposition 3](book-i/3.html) cuts a prescribed length from a longer segment.
