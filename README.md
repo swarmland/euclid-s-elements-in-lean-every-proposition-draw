@@ -91,3 +91,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 42](book-i/42.html) — Construct a parallelogram in a given angle.
 
 [Proposition 43](book-i/43.html) — Compare the complements about a diagonal.
+
+[Proposition 44](book-i/44.html) — Apply a triangle’s area to a given segment.
