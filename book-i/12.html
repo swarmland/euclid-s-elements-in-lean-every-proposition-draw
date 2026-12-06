@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book I.12 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main>
+  <article>
+    <section>
+      <small>Book I · Proposition 12</small>
+      <h1>Drop a perpendicular</h1>
+      <blockquote>To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.</blockquote>
+      <small><a href="https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/Euclid_ETexts/EuclidBookI_Heath1908/EuclidBookIProp12_Heath1908.php">T. L. Heath’s translation (1908)</a></small>
+      <p>Draw a circle centered at C that cuts AB in E and G. Bisect the chord EG at H. The two triangles CEH and CGH match on all three sides, so the adjacent angles at H are equal. CH is perpendicular to the line.</p>
+      <a href="../Euclid/BookI/Prop12.lean">Read the Lean proof</a>
+    </section>
+    <figure>
+      <svg id="diagram" role="img" aria-label="A circle centered at the external point cuts the line in a chord whose midpoint is the perpendicular foot"></svg>
+      <figcaption>
+        <h2>Move the point and the line</h2>
+        <fieldset aria-label="Construction controls"></fieldset>
+        <output></output>
+      </figcaption>
+    </figure>
+  </article>
+  <nav><a href="11.html">← Proposition 11</a></nav>
+</main>
+<script type="module" src="drop-perpendicular.js"></script>
+</html>
