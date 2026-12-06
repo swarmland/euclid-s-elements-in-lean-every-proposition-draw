@@ -44,3 +44,4 @@ import Euclid.BookI.Prop43
 import Euclid.BookI.Prop44
 import Euclid.BookI.Prop45
 import Euclid.BookI.Prop46
+import Euclid.BookI.Prop47

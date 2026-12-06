@@ -97,3 +97,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 45](book-i/45.html) — Match the area of a rectilineal figure.
 
 [Proposition 46](book-i/46.html) — Construct a square on a segment.
+
+[Proposition 47](book-i/47.html) — Compare the squares on a right triangle.
