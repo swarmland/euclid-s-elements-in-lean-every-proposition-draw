@@ -65,3 +65,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 29](book-i/29.html) — Read angles along parallel lines.
 
 [Proposition 30](book-i/30.html) — Compare parallels to a common line.
+
+[Proposition 31](book-i/31.html) — Draw a parallel through a point.

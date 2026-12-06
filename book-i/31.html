@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book I.31 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main>
+  <article>
+    <section>
+      <small>Book I · Proposition 31</small>
+      <h1>Draw a parallel through a point</h1>
+      <blockquote>Through a given point to draw a straight line parallel to a given straight line.</blockquote>
+      <small><a href="https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/Euclid_ETexts/EuclidBookI_Heath1908/EuclidBookIProp31_Heath1908.php">T. L. Heath’s translation (1908)</a></small>
+      <p>Choose D on BC and join AD. At A, copy angle ADC onto AD to locate ray AE, then extend EA to F. Equal alternate angles show that EF is parallel to BC. The Lean construction uses the same direction vector as BC.</p>
+      <a href="../Euclid/BookI/Prop31.lean">Read the Lean proof</a>
+    </section>
+    <figure>
+      <svg id="diagram" role="img" aria-label="Line EF through external point A and line BC, with copied angles at A and D"></svg>
+      <figcaption>
+        <h2>Move A and the auxiliary point D</h2>
+        <fieldset aria-label="Construction controls"></fieldset>
+        <output></output>
+      </figcaption>
+    </figure>
+  </article>
+  <nav><a href="30.html">← Proposition 30</a></nav>
+</main>
+<script type="module" src="draw-parallel.js"></script>
+</html>
