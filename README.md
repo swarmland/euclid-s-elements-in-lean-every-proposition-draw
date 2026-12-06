@@ -117,3 +117,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition II.6](book-ii/6.html) — Extend a bisected line.
 
 [Proposition II.7](book-ii/7.html) — The squares on the whole and one part.
+
+[Proposition II.8](book-ii/8.html) — Four rectangles and the remaining square.
