@@ -123,3 +123,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition II.9](book-ii/9.html) — Squares on the unequal parts.
 
 [Proposition II.10](book-ii/10.html) — Squares on an extended bisected line.
+
+[Proposition II.11](book-ii/11.html) — Divide a line in extreme and mean ratio.
