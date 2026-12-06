@@ -31,3 +31,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 12](book-i/12.html) — Drop a perpendicular.
 
 [Proposition 13](book-i/13.html) — Angles on a straight line.
+
+[Proposition 14](book-i/14.html) — When two rays form a line.
