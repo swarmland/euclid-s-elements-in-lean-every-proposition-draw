@@ -39,3 +39,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 16](book-i/16.html) — The exterior angle.
 
 [Proposition 17](book-i/17.html) — Two angles of a triangle.
+
+[Proposition 18](book-i/18.html) — The longer side.
