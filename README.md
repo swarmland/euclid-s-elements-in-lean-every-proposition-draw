@@ -99,3 +99,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 46](book-i/46.html) — Construct a square on a segment.
 
 [Proposition 47](book-i/47.html) — Compare the squares on a right triangle.
+
+[Proposition 48](book-i/48.html) — Recover a right angle from the three squares.
