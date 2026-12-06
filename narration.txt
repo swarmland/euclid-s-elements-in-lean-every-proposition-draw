@@ -1,0 +1,11 @@
+Euclid begins with a line segment. Can you construct an equilateral triangle on it? A drawing can suggest an answer. A proof has to explain why the construction works.
+
+Draw one circle around each endpoint, using the segment as the radius of both. Choose a point where the circles cross. Join that point to the two endpoints.
+
+Each new side is a radius of one of the circles. Both radii equal the original segment. That is the reason all three sides have the same length.
+
+Euclid’s Elements in Lean aims to let students, teachers, and proof writers explore all four hundred and sixty five propositions this way. Each entry will pair Heath’s translation with an interactive diagram and a proof checked by Lean.
+
+The project is starting with the forty eight propositions of Book One. At the time of this recording, the repository contains the project outline and license. The proposition pages still need to be built.
+
+To join, open the project on Swarmland and check its task list. Suggest a proposition, discuss its assumptions, or build a ready idea. Reviewers can run Lean and exercise the diagram before vouching for the result.
