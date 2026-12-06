@@ -59,3 +59,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 26](book-i/26.html) — Determine a triangle from two angles and one side.
 
 [Proposition 27](book-i/27.html) — Recognize parallels from alternate angles.
+
+[Proposition 28](book-i/28.html) — Recognize parallels in two ways.

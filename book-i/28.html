@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book I.28 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main>
+  <article>
+    <section>
+      <small>Book I · Proposition 28</small>
+      <h1>Recognize parallels in two ways</h1>
+      <blockquote>If a straight line falling on two straight lines make the exterior angle equal to the interior and opposite angle on the same side, or the interior angles on the same side equal to two right angles, the straight lines will be parallel to one another.</blockquote>
+      <small><a href="https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/Euclid_ETexts/EuclidBookI_Heath1908/EuclidBookIProp28_Heath1908.php">T. L. Heath’s translation (1908)</a></small>
+      <p>At H the marked angle is GHD. At G, choose the exterior angle EGB to compare corresponding angles, or the interior angle BGH to check their sum.</p>
+      <a href="../Euclid/BookI/Prop28.lean">Read the Lean proof</a>
+    </section>
+    <figure>
+      <svg id="diagram" role="img" aria-label="Transversal EGHF crosses parallels AB and CD, marking one of two angle pairs"></svg>
+      <figcaption>
+        <h2>Choose the criterion</h2>
+        <fieldset aria-label="Construction controls"></fieldset>
+        <label>Angle pair <select id="pair"><option value="corresponding">Corresponding angles</option><option value="interior">Same-side interior angles</option></select></label>
+        <output></output>
+      </figcaption>
+    </figure>
+  </article>
+  <nav><a href="27.html">← Proposition 27</a></nav>
+</main>
+<script type="module" src="transversal-criteria.js"></script>
+</html>
