@@ -1,2 +1,9 @@
 # euclid-s-elements-in-lean-every-proposition-draw
 Euclid's Elements in Lean, every proposition drawn: A browsable Euclid pairing Heath's translation, interactive diagrams and Lean-verified proofs for all 465 propositions.
+
+## Book I
+
+[Proposition 1](index.html) constructs an equilateral triangle on a given segment.
+Run `python3 -m http.server` in the repository and open the printed address to explore the construction.
+
+With Elan installed, run `lake exe cache get` and `lake build` to check the Lean proof.

@@ -1,0 +1,6 @@
+{
+  "name": "euclid-diagram-checks",
+  "private": true,
+  "scripts": { "test": "node diagram.cjs" },
+  "devDependencies": { "playwright": "1.58.2" }
+}
