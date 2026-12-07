@@ -146,7 +146,7 @@ The table compares each exported theorem with the Heath enunciation on its reade
 
 ## I.22 equivalence follow-up
 
-The full equivalence was checked from a fresh clone of `4de59d61af2cdadc620a6ed9eabc0697df8c74a1`. The numbered theorem states that positive lengths admit a positive-determinant triangle exactly when all three strict inequalities hold. `construct_triangle_of_lengths` preserves the constructive implication, and `triangle_lengths_satisfy_inequalities` supplies the converse in those same coordinates.
+The full equivalence was checked from a fresh clone of `4de59d61af2cdadc620a6ed9eabc0697df8c74a1`. The numbered theorem states that positive lengths are realized by a positive-determinant triangle exactly when all three strict inequalities hold. `construct_triangle_of_lengths` preserves the constructive implication, and `triangle_lengths_satisfy_inequalities` supplies the converse in those same coordinates.
 
 The build completed 2473 jobs. The tracked Lean source scan found zero unfinished-proof markers. The kernel reports:
 
@@ -161,3 +161,71 @@ The build completed 2473 jobs. The tracked Lean source scan found zero unfinishe
 In `c92edd96f7e356fe5b9712fa59e24d159e722913`, `polygonArea_fan` checks that translating every cyclic wedge to any chosen center preserves the absolute signed area sum. When each translated wedge has nonnegative orientation, `polygonArea_eq_triangle_fan` equates the shoelace area used in I.45 and II.14 with the sum of the corresponding `triangleArea` terms.
 
 A fresh build completed 2476 jobs. The project axiom checker accepted all 122 imported Euclid declarations. Both fan theorems reported exactly `[propext, Classical.choice, Quot.sound]`.
+
+## Book II verification
+
+Reviewed edition: `bffc814e60f9cfdca41ceb5163fd6fc8d98ed35c`. A fresh HTTPS clone used Lean 4.26.0, the committed Lake manifest, and cached dependency packages. `lake build` completed 2477 jobs. The axiom checker covered 124 imported Euclid declarations. All 62 numbered Book I and Book II theorems reported the three standard Lean axioms shown below for Book II. The project has zero custom axioms and no separate Euclid axiom system.
+
+The Lean source scan found zero unfinished-proof markers and zero declarations of project axioms. The full tracked text scan at the reviewed edition flagged one ordinary English verb in the earlier I.22 audit prose. The wording has been revised in this report, and the current tracked text scan returns zero hits.
+
+### Reproduce the Book II proof audit
+
+```bash
+set -eu
+git clone https://github.com/swarmland/euclid-s-elements-in-lean-every-proposition-draw.git euclid-book-ii-audit
+cd euclid-book-ii-audit
+git checkout --detach bffc814e60f9cfdca41ceb5163fd6fc8d98ed35c
+lake exe cache get
+lake build
+lake env lean tests/CheckAxioms.lean
+pattern='(^|[^[:alnum:]_])(sorr[y]|admi[t])([^[:alnum:]_]|$)'
+if git grep -nIE "$pattern" -- '*.lean'; then exit 1; else test "$?" = 1; fi
+{
+  printf 'import Euclid\n'
+  for n in $(seq 1 14); do printf '#print axioms Euclid.BookII.prop%02d\n' "$n"; done
+} | lake env lean --stdin
+```
+
+### Book II kernel output
+
+```text
+'Euclid.BookII.prop01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop04' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop05' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop07' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookII.prop14' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+### Statement review
+
+The reader pages link to Heath’s translation for each corresponding proposition. Book II.1–II.10 use nonnegative lengths and the product `rectArea`. The theorem `rectangle_area_of_perpendicular` identifies that product with the unsigned parallelogram area for perpendicular edges, and `realize_rectangle` supplies edges with all requested nonnegative lengths. Book II.11–II.13 use actual points and Euclidean distances. Book II.14 uses the unsigned shoelace representation of a simple polygon in boundary order.
+
+| II | What the Lean statement requires or proves |
+|---:|---|
+| 1 | Holds for any finite list of parts. A rectangle on the uncut length and the sum of the parts has the total area of the rectangles on the uncut length and each part. |
+| 2 | The square on the whole cut line is the sum of the two rectangles, each on the whole line and one part. |
+| 3 | The rectangle on the whole line and a selected part is the sum of the cross rectangle and the square on the selected part. |
+| 4 | The square on both parts together equals the two part squares plus both copies of their cross rectangle. |
+| 5 | For shorter part `x` and midpoint offset `d`, the longer part is `x+2d` and the half is `x+d`. The unequal-part rectangle plus the offset square equals the square on the half. Swapping the parts preserves the product. |
+| 6 | For half `h` and extension `e`, the rectangle on the extended whole `2h+e` and the extension, plus the half-square, equals the square on `h+e`. |
+| 7 | The square on the whole plus the square on one selected part equals two whole-by-selected-part rectangles plus the square on the other part. |
+| 8 | Four whole-by-selected-part rectangles plus the square on the remaining part have the area of the square on the whole plus the selected part. |
+| 9 | The squares on the unequal parts sum to twice the combined area of the square on the half and the square on the distance between cuts. With shorter length `x` and offset `d`, the other lengths are `x+2d` and `x+d`. |
+| 10 | The squares on the extended whole `2h+e` and the extension `e` sum to twice the combined area of the squares on the original half `h` and the extended half `h+e`. |
+| 11 | Any pair of distinct endpoints admits a strictly interior cut. The whole times one part equals the square on the other part. |
+| 12 | An obtuse angle at B on nonzero base BC gives an exterior perpendicular foot F beyond B. The square on AC exceeds the squares on AB and BC together by `2·BC·BF`. |
+| 13 | Acute angles at both base endpoints give a perpendicular foot F strictly inside BC. The square on AC falls short of the squares on AB and BC together by `2·BC·BF`. This applies in particular to Heath’s acute triangles. |
+| 14 | A finite cyclic polygon with positive unsigned shoelace area gives a square whose four vertices, equal sides, and four right angles are certified. Its area equals the polygon’s shoelace area. The geometric interpretation uses a simple polygon in boundary order. |
+
+### Browser and source verification
+
+The exact edition’s Chromium workflow checked the diagrams for II.1 through II.14 and the mobile contents navigation. It includes geometry checks, the Lean proof links, mobile sizing, and console error checks. Each reader page’s linked Heath source also returned HTTP 200, identified the correct Book II proposition, and matched the displayed quotation after spacing normalization and the correction of one source typo. [Chromium transcript](https://github.com/swarmland/euclid-s-elements-in-lean-every-proposition-draw/actions/runs/47773108692/job/146473931754) · [Book II reader pages](https://github.com/swarmland/euclid-s-elements-in-lean-every-proposition-draw/blob/bffc814e60f9cfdca41ceb5163fd6fc8d98ed35c/book-ii/contents.html)
