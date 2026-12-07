@@ -199,3 +199,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.30](book-iii/30.html) — Bisect a chosen circle arc.
 
 [Proposition III.31](book-iii/31.html) — Compare angles in and of a circle segment.
+
+[Proposition III.32](book-iii/32.html) — Compare tangent–chord angles with alternate segments.
