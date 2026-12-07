@@ -27,3 +27,4 @@ import Euclid.BookI.Prop26
 import Euclid.BookI.Prop27
 import Euclid.BookI.Prop28
 import Euclid.BookI.Prop29
+import Euclid.BookI.Prop30
