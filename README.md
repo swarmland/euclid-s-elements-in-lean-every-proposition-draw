@@ -87,3 +87,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 40](book-i/40.html) — Find the parallel through equal-area apexes.
 
 [Proposition 41](book-i/41.html) — Double a triangle’s area with a parallelogram.
+
+[Proposition 42](book-i/42.html) — Construct a parallelogram in a given angle.
