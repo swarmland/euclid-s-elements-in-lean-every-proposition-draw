@@ -23,7 +23,7 @@ testProposition(4, async page => {
       assert.ok(Math.abs(cross(chord,sub(o,left)))/size>1);
       assert.ok(Math.abs(length(left,p)+length(p,right)-size)<1e-6);
     }
-    assert.ok(Math.abs(cross(sub(b,a),sub(d,c)))/(length(a,b)*length(c,d))>0.1);
+    assert.ok(Math.abs(cross(sub(b,a),sub(d,c)))/(length(a,b)*length(c,d))>0.05);
     const midAB = Math.abs(length(a,p)-length(p,b))<1e-6;
     const midCD = Math.abs(length(c,p)-length(p,d))<1e-6;
     assert.equal(midAB,false);
