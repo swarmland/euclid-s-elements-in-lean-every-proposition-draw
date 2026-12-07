@@ -73,3 +73,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 33](book-i/33.html) — Join corresponding ends of equal parallels.
 
 [Proposition 34](book-i/34.html) — Bisect a parallelogram by its diagonal.
+
+[Proposition 35](book-i/35.html) — Shear two parallelograms on the same base.

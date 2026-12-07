@@ -18,7 +18,12 @@ module.exports = async function testConstruction(number, statement, exercise) {
     assert.match(await (await page.request.get(new URL(link,page.url()).href)).text(),
       new RegExp("theorem prop"+String(number).padStart(2,"0")+"\\b"));
     async function setSlider(index,fraction) {
-      const box=await page.getByRole("slider").nth(index).boundingBox();
+      const slider=page.getByRole("slider").nth(index);
+      if (fraction===0 || fraction===1) {
+        await slider.press(fraction===0?"Home":"End");
+        return;
+      }
+      const box=await slider.boundingBox();
       await page.mouse.click(box.x+box.width*fraction,box.y+box.height/2);
       await page.waitForTimeout(500);
     }
