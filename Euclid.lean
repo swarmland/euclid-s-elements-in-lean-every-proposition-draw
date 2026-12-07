@@ -91,3 +91,4 @@ import Euclid.BookIII.Prop26
 import Euclid.BookIII.Prop27
 import Euclid.BookIII.Prop28
 import Euclid.BookIII.Prop29
+import Euclid.BookIII.Prop30
