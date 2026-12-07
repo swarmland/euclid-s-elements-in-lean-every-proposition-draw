@@ -33,3 +33,4 @@ import Euclid.BookI.Prop32
 import Euclid.BookI.Prop33
 import Euclid.BookI.Prop34
 import Euclid.BookI.Prop35
+import Euclid.BookI.Prop36
