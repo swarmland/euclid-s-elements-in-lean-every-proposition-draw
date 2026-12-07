@@ -40,3 +40,4 @@ import Euclid.BookI.Prop39
 import Euclid.BookI.Prop40
 import Euclid.BookI.Prop41
 import Euclid.BookI.Prop42
+import Euclid.BookI.Prop43
