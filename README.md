@@ -159,3 +159,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.10](book-iii/10.html) — Count the intersections of two circles.
 
 [Proposition III.11](book-iii/11.html) — Extend the center line to internal tangency.
+
+[Proposition III.12](book-iii/12.html) — Find the external contact between the centers.
