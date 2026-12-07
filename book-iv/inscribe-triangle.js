@@ -1,15 +1,13 @@
 import {angleDegrees, circle, clear, point, region, report, sliders, values} from "../book-i/drawing.js";
+import {circumcenterFromHorizontalBase} from "./circumcenter-geometry.js";
 
 function redraw() {
   const [apexX, height, radius] = values();
   const a = [22, 164];
   const b = [118, 164];
   const c = [apexX, a[1] - height];
-  const midX = (a[0] + b[0]) / 2;
-  const halfBase = (b[0] - a[0]) / 2;
-  const dy = (halfBase ** 2 - (apexX - midX) ** 2 - height ** 2) / (2 * height);
-  const circumcenter = [midX, a[1] + dy];
-  const scale = radius / Math.hypot(halfBase, dy);
+  const circumcenter = circumcenterFromHorizontalBase(a, b, c);
+  const scale = radius / Math.hypot(a[0] - circumcenter[0], a[1] - circumcenter[1]);
   const center = [260, 106];
   const source = [a, b, c];
   const image = source.map(([x, y]) => [

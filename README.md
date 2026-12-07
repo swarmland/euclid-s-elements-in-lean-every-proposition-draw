@@ -221,3 +221,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition IV.3](book-iv/3.html) — Circumscribe an equiangular triangle.
 
 [Proposition IV.4](book-iv/4.html) — Inscribe a circle in a triangle.
+
+[Proposition IV.5](book-iv/5.html) — Circumscribe a circle about a triangle.
