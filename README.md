@@ -209,3 +209,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.35](book-iii/35.html) — Compare products of intersecting chord portions.
 
 [Proposition III.36](book-iii/36.html) — Compare a secant product with a tangent square.
+
+[Proposition III.37](book-iii/37.html) — Recognize a tangent by its length.
