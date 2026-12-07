@@ -147,3 +147,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.4](book-iii/4.html) — Compare two intersecting chords.
 
 [Proposition III.5](book-iii/5.html) — Compare the centers of crossing circles.
+
+[Proposition III.6](book-iii/6.html) — Compare the centers of tangent circles.
