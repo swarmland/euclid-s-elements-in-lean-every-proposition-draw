@@ -56,3 +56,4 @@ import Euclid.BookII.Prop07
 import Euclid.BookII.Prop08
 import Euclid.BookII.Prop09
 import Euclid.BookII.Prop10
+import Euclid.BookII.Prop11
