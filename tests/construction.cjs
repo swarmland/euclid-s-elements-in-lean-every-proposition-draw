@@ -28,6 +28,7 @@ module.exports = async function testConstruction(number, statement, exercise) {
           node.id.slice(6),[node.cx.baseVal.value,node.cy.baseVal.value]
         ])));
     }
+    await page.locator('svg circle[id^="point-"]').first().waitFor({state:"attached"});
     await exercise({page,setSlider,positions});
     await page.setViewportSize({width:375,height:720});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
