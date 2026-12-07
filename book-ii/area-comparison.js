@@ -4,7 +4,7 @@ import {element,rectangle,label} from "./rectangles.js";
 // Each side is a list of [width,height] pairs in the units of the given line.
 export function compare(specs,geometry){
   sliders(specs,()=>{
-    const {marks,left,right}=geometry(...values());
+    const {marks,left,right,readout}=geometry(...values());
     const gap=5,margin=12,markY=8;
     const span=row=>row.reduce((n,[w])=>n+w+gap,-gap);
     const height=row=>Math.max(...row.map(([,h])=>h));
@@ -27,6 +27,6 @@ export function compare(specs,geometry){
     draw(left,top,"left","#a9cbb7");draw(right,second,"right","#edcfb5");
     const terms=row=>row.map(([w,h])=>w+" × "+h).join(" + ");
     const total=left.reduce((n,[w,h])=>n+w*h,0);
-    report(terms(left)+" = "+terms(right)+" = "+total);
+    report(readout ?? terms(left)+" = "+terms(right)+" = "+total);
   });
 }
