@@ -3,3 +3,4 @@ import Euclid.BookI.Prop02
 import Euclid.BookI.Prop03
 import Euclid.BookI.Prop04
 import Euclid.BookI.Prop05
+import Euclid.BookI.Prop06

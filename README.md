@@ -15,3 +15,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 4](book-i/4.html) establishes side–angle–side congruence.
 
 [Proposition 5](book-i/5.html) — The isosceles triangle.
+
+[Proposition 6](book-i/6.html) — Equal angles, equal sides.
