@@ -1,0 +1,31 @@
+name: Lean
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  book-i:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+      - name: Inspect the axioms of I.1
+        run: |
+          printf 'import Euclid\n#print axioms Euclid.BookI.prop01\n' | lake env lean --stdin
+  diagram:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --prefix tests
+      - run: cd tests && npx playwright install --with-deps chromium
+      - name: Exercise the construction in Chromium
+        run: |
+          python3 -m http.server 8186 --bind 127.0.0.1 &
+          trap 'kill $!' EXIT
+          npm test --prefix tests
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diagram-demo
+          path: tests/artifacts
