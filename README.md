@@ -79,3 +79,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 36](book-i/36.html) — Compare parallelograms on equal bases.
 
 [Proposition 37](book-i/37.html) — Slide a triangle’s apex along a parallel.
+
+[Proposition 38](book-i/38.html) — Compare triangles on different equal bases.
