@@ -185,3 +185,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.23](book-iii/23.html) — Compare two segments on the same chord.
 
 [Proposition III.24](book-iii/24.html) — Align similar segments on equal chords.
+
+[Proposition III.25](book-iii/25.html) — Reconstruct a circle from its segment.
