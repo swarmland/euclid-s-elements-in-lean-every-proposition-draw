@@ -139,3 +139,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 ## Book III
 
 [Proposition III.1](book-iii/1.html) — Find the center of a circle.
+
+[Proposition III.2](book-iii/2.html) — Trace a chord inside the circle.
