@@ -103,3 +103,4 @@ import Euclid.BookIII.Prop37
 import Euclid.BookIV.Prop01
 import Euclid.BookIV.Prop02
 import Euclid.BookIV.Prop03
+import Euclid.BookIV.Prop04

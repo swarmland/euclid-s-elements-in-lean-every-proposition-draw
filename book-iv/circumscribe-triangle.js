@@ -1,23 +1,12 @@
 import {angleDegrees, circle, clear, line, point, region, report, sliders, values} from "../book-i/drawing.js";
 
-function distance([x, y], [u, v]) {
-  return Math.hypot(x - u, y - v);
-}
-
-function perpendicularFoot([x, y], [ax, ay], [bx, by]) {
-  const dx = bx - ax, dy = by - ay;
-  const t = ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy);
-  return [ax + t * dx, ay + t * dy];
-}
+import {triangleIncenter, perpendicularFoot} from "./incenter-geometry.js";
 
 function redraw() {
   const [apexX, height, radius] = values();
   const a = [22, 156], b = [118, 156], c = [apexX, 156 - height];
   const source = [a, b, c];
-  const sides = [distance(b, c), distance(c, a), distance(a, b)];
-  const perimeter = sides.reduce((sum, length) => sum + length, 0);
-  const incenter = [0, 1].map(axis =>
-    source.reduce((sum, p, i) => sum + p[axis] * sides[i], 0) / perimeter);
+  const incenter = triangleIncenter(source);
   const inradius = a[1] - incenter[1];
   const scale = radius / inradius;
   const center = [248, 109];
