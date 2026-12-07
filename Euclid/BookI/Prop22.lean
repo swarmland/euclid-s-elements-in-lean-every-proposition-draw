@@ -34,4 +34,27 @@ theorem prop22 (u s v : ℝ) (hu : 0 < u) (hs : 0 < s) (hv : 0 < v)
   · simp only [determinant, sub_zero, sub_self, zero_mul]
     exact mul_pos hs (div_pos (Real.sqrt_pos.2 hr) (by positivity))
 
+private theorem strict_side_of_area {s u v : ℝ} (hu : 0 < u) (hv : 0 < v)
+    (ha : 0 < 4*u^2*v^2 - (u^2+v^2-s^2)^2) : s < u+v := by
+  by_contra! h
+  have hsq := mul_self_le_mul_self (by positivity : 0 ≤ u+v) h
+  have hbound : 2*u*v ≤ s^2-u^2-v^2 := by nlinarith only [hsq]
+  have hbad := mul_self_le_mul_self (by positivity : 0 ≤ 2*u*v) hbound
+  nlinarith only [ha,hbad]
+
+/-- The three strict inequalities are also necessary for the positive-area
+triangle in I.22, using the same coordinate lengths as the construction. -/
+theorem triangle_lengths_satisfy_inequalities (f g k : Point)
+    (hu : 0 < length f k) (hs : 0 < length f g) (hv : 0 < length g k)
+    (ha : 0 < determinant f g k) :
+    length f g < length f k + length g k ∧
+      length g k < length f g + length f k ∧
+      length f k < length f g + length g k := by
+  have sq (p q : Point) : length p q ^ 2 = (q.1-p.1)^2 + (q.2-p.2)^2 :=
+    Real.sq_sqrt (by positivity)
+  have hp : 0 < 4 * determinant f g k ^ 2 := by positivity
+  refine ⟨strict_side_of_area hu hv ?_, strict_side_of_area hs hu ?_,
+    strict_side_of_area hs hv ?_⟩ <;>
+    simp only [sq] <;> unfold determinant at hp <;> nlinarith only [hp]
+
 end Euclid.BookI
