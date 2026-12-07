@@ -106,6 +106,8 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 
 ## Book II
 
+[Book II contents](book-ii/contents.html)
+
 [Proposition II.1](book-ii/1.html) — Partition a rectangle into strips.
 
 [Proposition II.2](book-ii/2.html) — Cut a square into two rectangles.
