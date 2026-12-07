@@ -163,3 +163,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.12](book-iii/12.html) — Find the external contact between the centers.
 
 [Proposition III.13](book-iii/13.html) — Distinguish tangency from crossing.
+
+[Proposition III.14](book-iii/14.html) — Compare equal chords and center distances.
