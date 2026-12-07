@@ -167,3 +167,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.14](book-iii/14.html) — Compare equal chords and center distances.
 
 [Proposition III.15](book-iii/15.html) — Order chord lengths by center distance.
+
+[Proposition III.16](book-iii/16.html) — Draw a tangent at the end of the diameter.
