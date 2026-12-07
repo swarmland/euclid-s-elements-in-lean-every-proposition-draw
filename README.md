@@ -181,3 +181,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.21](book-iii/21.html) — Compare inscribed angles in the same segment.
 
 [Proposition III.22](book-iii/22.html) — Add opposite angles in a cyclic quadrilateral.
+
+[Proposition III.23](book-iii/23.html) — Compare two segments on the same chord.
