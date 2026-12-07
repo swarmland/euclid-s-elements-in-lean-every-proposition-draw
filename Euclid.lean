@@ -76,3 +76,4 @@ import Euclid.BookIII.Prop11
 import Euclid.BookIII.Prop12
 import Euclid.BookIII.Prop13
 import Euclid.BookIII.Prop14
+import Euclid.BookIII.Prop15
