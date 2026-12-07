@@ -173,3 +173,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.17](book-iii/17.html) — Construct a tangent from an exterior point.
 
 [Proposition III.18](book-iii/18.html) — Check the tangent against the contact radius.
+
+[Proposition III.19](book-iii/19.html) — Find the center line from the tangent.
