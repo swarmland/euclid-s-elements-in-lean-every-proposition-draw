@@ -53,3 +53,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 23](book-i/23.html) — Copy an angle onto a given ray.
 
 [Proposition 24](book-i/24.html) — Compare two triangles with matching arms.
+
+[Proposition 25](book-i/25.html) — Recover the angle order from the bases.
