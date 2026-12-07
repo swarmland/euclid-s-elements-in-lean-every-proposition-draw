@@ -103,3 +103,7 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 47](book-i/47.html) — Compare the squares on a right triangle.
 
 [Proposition 48](book-i/48.html) — Recover a right angle from the three squares.
+
+## Book II
+
+[Proposition II.1](book-ii/1.html) — Partition a rectangle into strips.
