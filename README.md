@@ -217,3 +217,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition IV.1](book-iv/1.html) — Fit a segment into a circle.
 
 [Proposition IV.2](book-iv/2.html) — Inscribe an equiangular triangle.
+
+[Proposition IV.3](book-iv/3.html) — Circumscribe an equiangular triangle.
