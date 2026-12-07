@@ -29,3 +29,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 11](book-i/11.html) — Erect a perpendicular.
 
 [Proposition 12](book-i/12.html) — Drop a perpendicular.
+
+[Proposition 13](book-i/13.html) — Angles on a straight line.
