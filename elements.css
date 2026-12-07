@@ -6,3 +6,8 @@ nav{margin-top:24px;font-size:16px}
   fieldset label { white-space: normal; }
   input[type="checkbox"] { width: auto; }
 }
+.contents { max-width: 52rem; }
+.contents section { margin: 2rem 0; }
+.contents h2 { font-size: 1.25rem; }
+.contents li { padding: .22rem 0 .22rem .25rem; }
+.contents li::marker { color: #37695e; font-variant-numeric: tabular-nums; }
