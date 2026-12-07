@@ -24,7 +24,7 @@ function element(tag,attrs) {
   return node;
 }
 export function line(a,b,stroke="#365b50",width=2) {
-  element("path",{d:"M"+a+" L"+b,stroke,"stroke-width":width,fill:"none"});
+  return element("path",{d:"M"+a+" L"+b,stroke,"stroke-width":width,fill:"none"});
 }
 export function region(points) {
   return element("path",{d:"M"+points.join(" L")+" Z",fill:"#e5eee6",stroke:"#365b50","stroke-width":2});
