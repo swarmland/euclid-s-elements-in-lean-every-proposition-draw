@@ -15,3 +15,4 @@ import Euclid.BookI.Prop14
 import Euclid.BookI.Prop15
 import Euclid.BookI.Prop16
 import Euclid.BookI.Prop17
+import Euclid.BookI.Prop18
