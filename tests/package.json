@@ -1,6 +1,6 @@
 {
   "name": "euclid-diagram-checks",
   "private": true,
-  "scripts": { "test": "node diagram.cjs && node transfer.cjs && node cut.cjs && node sas.cjs && node isosceles.cjs && node equal-angles.cjs" },
+  "scripts": { "test": "node diagram.cjs && node transfer.cjs && node cut.cjs && node sas.cjs && node isosceles.cjs && node equal-angles.cjs && node unique-apex.cjs" },
   "devDependencies": { "playwright": "1.58.2" }
 }

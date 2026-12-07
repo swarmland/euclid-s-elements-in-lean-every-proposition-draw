@@ -17,3 +17,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 5](book-i/5.html) — The isosceles triangle.
 
 [Proposition 6](book-i/6.html) — Equal angles, equal sides.
+
+[Proposition 7](book-i/7.html) — One apex on each side.
