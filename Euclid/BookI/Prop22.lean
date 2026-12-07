@@ -4,7 +4,7 @@ import Mathlib.Tactic.FieldSimp
 namespace Euclid.BookI
 
 /-- I.22: construct a genuine triangle from three given lengths. -/
-theorem prop22 (u s v : ℝ) (hu : 0 < u) (hs : 0 < s) (hv : 0 < v)
+theorem construct_triangle_of_lengths (u s v : ℝ) (hu : 0 < u) (hs : 0 < s) (hv : 0 < v)
     (h₁ : s < u+v) (h₂ : v < s+u) (h₃ : u < s+v) :
     ∃ f g k : Point, length f g = s ∧ length f k = u ∧ length g k = v ∧
       0 < determinant f g k := by
@@ -56,5 +56,18 @@ theorem triangle_lengths_satisfy_inequalities (f g k : Point)
   refine ⟨strict_side_of_area hu hv ?_, strict_side_of_area hs hu ?_,
     strict_side_of_area hs hv ?_⟩ <;>
     simp only [sq] <;> unfold determinant at hp <;> nlinarith only [hp]
+
+
+/-- I.22: a positive-area triangle exists exactly when its three positive
+side lengths satisfy the strict triangle inequalities. -/
+theorem prop22 (u s v : ℝ) (hu : 0 < u) (hs : 0 < s) (hv : 0 < v) :
+    (s < u+v ∧ v < s+u ∧ u < s+v) ↔
+      ∃ f g k : Point, length f g = s ∧ length f k = u ∧ length g k = v ∧
+        0 < determinant f g k := by
+  constructor
+  · rintro ⟨h₁,h₂,h₃⟩
+    exact construct_triangle_of_lengths u s v hu hs hv h₁ h₂ h₃
+  · rintro ⟨f,g,k,rfl,rfl,rfl,ha⟩
+    exact triangle_lengths_satisfy_inequalities f g k hu hs hv ha
 
 end Euclid.BookI
