@@ -115,3 +115,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition II.4](book-ii/4.html) — Dissect the square on a cut line.
 
 [Proposition II.5](book-ii/5.html) — Compare the two cuts of a line.
+
+[Proposition II.6](book-ii/6.html) — Extend a bisected line.
