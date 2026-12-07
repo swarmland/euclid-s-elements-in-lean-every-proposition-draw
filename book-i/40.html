@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book I.40 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main>
+  <article>
+    <section>
+      <small>Book I · Proposition 40</small>
+      <h1>Find the parallel through equal-area apexes</h1>
+      <blockquote>Equal triangles which are on equal bases and on the same side are also in the same parallels.</blockquote>
+      <small><a href="https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/Euclid_ETexts/EuclidBookI_Heath1908/EuclidBookIProp40_Heath1908.php">T. L. Heath’s translation (1908)</a></small>
+      <p>Set equal bases BC and EF on the baseline and give the triangles equal areas. On the same side, the two apex heights must agree. Translating or reversing EF leaves the parallel through A and D fixed when the area and base length stay fixed.</p>
+      <a href="../Euclid/BookI/Prop40.lean">Read the Lean proof</a>
+    </section>
+    <figure>
+      <svg id="diagram" role="img" aria-label="Equal-area triangles on distinct equal bases and the parallel through their apexes"></svg>
+      <figcaption>
+        <h2>Move the second base</h2>
+        <fieldset aria-label="Construction controls"></fieldset>
+        <label><input type="checkbox" id="reverse"> Reverse EF</label>
+        <output></output>
+      </figcaption>
+    </figure>
+  </article>
+  <nav><a href="39.html">← Proposition 39</a></nav>
+</main>
+<script type="module" src="recover-apex-parallel.js"></script>
+</html>
