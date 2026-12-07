@@ -131,3 +131,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition II.12](book-ii/12.html) — The square opposite an obtuse angle.
 
 [Proposition II.13](book-ii/13.html) — The square opposite an acute angle.
+
+[Proposition II.14](book-ii/14.html) — Construct a square equal to a rectilineal figure.
