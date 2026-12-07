@@ -177,3 +177,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.19](book-iii/19.html) — Find the center line from the tangent.
 
 [Proposition III.20](book-iii/20.html) — Double the inscribed angle at the center.
+
+[Proposition III.21](book-iii/21.html) — Compare inscribed angles in the same segment.
