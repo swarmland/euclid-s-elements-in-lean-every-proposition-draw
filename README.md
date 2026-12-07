@@ -8,7 +8,7 @@ Euclid's Elements in Lean, every proposition drawn: A browsable Euclid pairing H
 [Proposition 1](index.html) constructs an equilateral triangle on a given segment.
 Run `python3 -m http.server` in the repository and open the printed address to explore the construction.
 
-With Elan installed, run `lake exe cache get` and `lake build` to check the Lean proof.
+With Elan installed, run `lake exe cache get` and `lake build` to check the Lean proofs. Run `lake env lean tests/CheckAxioms.lean` to check their axiom dependencies.
 
 [Proposition 2](book-i/2.html) transfers a given length to a chosen endpoint.
 
