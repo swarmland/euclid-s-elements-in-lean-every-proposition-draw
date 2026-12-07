@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book I.14 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main>
+  <article>
+    <section>
+      <small>Book I · Proposition 14</small>
+      <h1>When two rays form a line</h1>
+      <blockquote>If with any straight line, and at a point on it, two straight lines not lying on the same side make the adjacent angles equal to two right angles, the two straight lines will be in a straight line with one another.</blockquote>
+      <small><a href="https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/Euclid_ETexts/EuclidBookI_Heath1908/EuclidBookIProp14_Heath1908.php">T. L. Heath’s translation (1908)</a></small>
+      <p>BC and BD lie on opposite sides of BA. Vary the two adjacent angles independently, then make the second the supplement of the first. The two outer rays then form the straight line CBD.</p>
+      <a href="../Euclid/BookI/Prop14.lean">Read the Lean proof</a>
+    </section>
+    <figure>
+      <svg id="diagram" role="img" aria-label="Two rays on opposite sides of BA can be adjusted into a straight line"></svg>
+      <figcaption>
+        <h2>Set the adjacent angles</h2>
+        <fieldset aria-label="Construction controls"></fieldset>
+        <button type="button" id="supplement">Set the supplement</button>
+        <output></output>
+      </figcaption>
+    </figure>
+  </article>
+  <nav><a href="13.html">← Proposition 13</a></nav>
+</main>
+<script type="module" src="supplementary-rays.js"></script>
+</html>
