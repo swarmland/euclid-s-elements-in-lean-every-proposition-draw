@@ -27,7 +27,7 @@ export function line(a,b,stroke="#365b50",width=2) {
   element("path",{d:"M"+a+" L"+b,stroke,"stroke-width":width,fill:"none"});
 }
 export function region(points) {
-  element("path",{d:"M"+points.join(" L")+" Z",fill:"#e5eee6",stroke:"#365b50","stroke-width":2});
+  return element("path",{d:"M"+points.join(" L")+" Z",fill:"#e5eee6",stroke:"#365b50","stroke-width":2});
 }
 export function point(name,[x,y],offset=[4,-4]) {
   element("circle",{id:"point-"+name,cx:x,cy:y,r:2,fill:"#2e483d"});
