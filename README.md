@@ -121,3 +121,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition II.7](book-ii/7.html) — The squares on the whole and one part.
 
 [Proposition II.8](book-ii/8.html) — Four rectangles and the remaining square.
+
+[Proposition II.9](book-ii/9.html) — Squares on the unequal parts.
