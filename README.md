@@ -57,3 +57,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 25](book-i/25.html) — Recover the angle order from the bases.
 
 [Proposition 26](book-i/26.html) — Determine a triangle from two angles and one side.
+
+[Proposition 27](book-i/27.html) — Recognize parallels from alternate angles.
