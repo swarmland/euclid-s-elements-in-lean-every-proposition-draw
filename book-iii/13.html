@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book III.13 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main><article><section>
+  <small>Book III · Proposition 13</small><h1>Distinguish tangency from crossing</h1>
+  <blockquote>A circle does not touch a circle at more points than one, whether it touch it internally or externally.</blockquote>
+  <small><a href="https://www.claymath.org/library/historical/euclid/files/elem.3.10.html">Heath’s translation</a></small>
+  <p>Two tangent circles have one shared point, inside or outside. Switch to crossing to see two intersections.</p>
+  <a href="../Euclid/BookIII/Prop13.lean">Read the Lean proof</a>
+</section><figure>
+  <svg id="diagram" role="img" aria-label="Two circles with one contact in each tangency mode"></svg>
+  <figcaption><h2>Change the circle configuration</h2>
+    <label>Configuration <select id="configuration"><option value="internal">Internal tangency</option>
+      <option value="touching">External tangency</option><option value="crossing">Crossing</option></select></label>
+    <fieldset aria-label="Radius controls"></fieldset><output></output>
+  </figcaption>
+</figure></article><nav><a href="12.html">← Book III.12</a><a href="11.html">Book III.11 →</a></nav></main>
+<script type="module" src="circle-intersections.js"></script>
+</html>
