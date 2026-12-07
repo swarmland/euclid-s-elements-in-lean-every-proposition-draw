@@ -155,3 +155,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.8](book-iii/8.html) — Compare near and far contacts from outside a circle.
 
 [Proposition III.9](book-iii/9.html) — Find the center from three equal distances.
+
+[Proposition III.10](book-iii/10.html) — Count the intersections of two circles.

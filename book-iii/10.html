@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book III.10 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main><article><section>
+  <small>Book III · Proposition 10</small><h1>Count the intersections of two circles</h1>
+  <blockquote>A circle does not cut a circle at more points than two.</blockquote>
+  <small><a href="https://www.claymath.org/library/historical/euclid/files/elem.3.10.html">Heath’s translation</a></small>
+  <p>Two distinct circles can cross twice, touch once, or have no points in common. Three distinct common points would identify the same center and radius.</p>
+  <a href="../Euclid/BookIII/Prop10.lean">Read the Lean proof</a>
+</section><figure>
+  <svg id="diagram" role="img" aria-label="Two circles with two, one, or zero common points"></svg>
+  <figcaption><h2>Change the circle configuration</h2>
+    <label>Configuration <select id="configuration"><option value="crossing">Crossing</option>
+      <option value="touching">Touching</option><option value="separate">Separate</option></select></label>
+    <fieldset aria-label="Radius controls"></fieldset><output></output>
+  </figcaption>
+</figure></article><nav><a href="9.html">← Book III.9</a></nav></main>
+<script type="module" src="circle-intersections.js"></script>
+</html>
