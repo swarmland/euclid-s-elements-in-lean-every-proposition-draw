@@ -201,3 +201,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.31](book-iii/31.html) — Compare angles in and of a circle segment.
 
 [Proposition III.32](book-iii/32.html) — Compare tangent–chord angles with alternate segments.
+
+[Proposition III.33](book-iii/33.html) — Construct a segment with a prescribed angle.
