@@ -13,3 +13,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 3](book-i/3.html) cuts a prescribed length from a longer segment.
 
 [Proposition 4](book-i/4.html) establishes side–angle–side congruence.
+
+[Proposition 5](book-i/5.html) — The isosceles triangle.
