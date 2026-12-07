@@ -1,0 +1,145 @@
+# Book I verification
+
+Reviewed proof tree: `c25e8eb487a4c7bcff2ff770e038896cc9f76710`. The build used a fresh HTTPS clone, Lean 4.26.0, the committed Lake manifest, and cached dependency packages. Lake compiled the Euclid modules inside that clone.
+
+**Custom axioms introduced: zero. Euclid-specific axiom system introduced: none.** The propositions use mathlib’s real Cartesian model. Construction statements establish a geometric witness in that model.
+
+The numbered I.33 theorem now proves that the equal joining segments have supporting lines with no common point. The earlier affine result remains available as `prop33_affine`.
+
+## Reproduce
+
+Run in Bash with Elan installed. The cache step obtains dependency compilation products. The build uses the project’s normal entry point.
+
+```bash
+set -eu
+git clone https://github.com/swarmland/euclid-s-elements-in-lean-every-proposition-draw.git euclid-audit
+cd euclid-audit
+git checkout --detach c25e8eb487a4c7bcff2ff770e038896cc9f76710
+lake exe cache get
+lake build
+pattern='(^|[^[:alnum:]_])(sorr[y]|admi[t])([^[:alnum:]_]|$)'
+if git grep -nIE "$pattern" -- .; then exit 1; else test "$?" = 1; fi
+if git grep -nE '^[[:space:]]*(private[[:space:]]+)?(axiom|axioms|constant)[[:space:]]' -- '*.lean'; then
+  exit 1
+else
+  test "$?" = 1
+fi
+{
+  printf 'import Euclid\n'
+  for n in $(seq 1 48); do printf '#print axioms Euclid.BookI.prop%02d\n' "$n"; done
+  printf '#print axioms Euclid.BookI.prop33_affine\n'
+} | lake env lean --stdin
+```
+
+The proof-placeholder search covers the full tracked text tree, including documentation, workflows, and tests. The kernel inspection follows dependencies transitively through the imported declarations.
+
+## Observed results
+
+The build exited zero with `Build completed successfully (2471 jobs).` Both tracked-tree searches exited one, with zero matches. The kernel command exited zero and printed all 48 numbered theorems and the I.33 helper below.
+
+```text
+'Euclid.BookI.prop01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop04' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop05' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop07' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop46' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.prop33_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+## Statement review
+
+The table compares each exported theorem with the Heath enunciation on its reader page. Names can be permuted. Construction rows describe the witness required by the type. The area rows use absolute determinants or the unsigned shoelace definition, as indicated.
+
+| I | What the Lean statement requires or proves |
+|---:|---|
+| 1 | For every nonzero AB, a third point gives all three equal lengths and positive oriented area. |
+| 2 | For any start A and nonzero segment BC, AL has length BC. |
+| 3 | Strictly between the endpoints of the longer segment, the cut point gives exactly the shorter length. |
+| 4 | Two sides and their included angle imply triangle congruence, the third side equality and both remaining angle equalities. |
+| 5 | Equal legs imply equal base angles and equal exterior angles for every pair of strict extensions. |
+| 6 | Equal angles in a noncollinear triangle imply equality of their opposite sides. |
+| 7 | Equal distances from both base endpoints identify the apex uniquely on the same open side. |
+| 8 | All three corresponding side equalities imply equality of the angle contained by the selected pair. |
+| 9 | Both subangles formed by the constructed ray are half the given angle. |
+| 10 | The midpoint witness lies strictly between the endpoints and is equidistant from them. |
+| 11 | Through any point on the given line there is a nonzero direction perpendicular to every nonzero direction on that line. |
+| 12 | The foot belongs to the given line, and the segment from the external point makes a right angle with it. |
+| 13 | The adjacent angles sum to π, and each is π/2 when equal. |
+| 14 | Opposite-side adjacent rays making a sum of π form a straight line through the vertex. |
+| 15 | Strict intersection gives both vertical-angle equalities. |
+| 16 | The exterior angle at a strictly extended side exceeds each of the two remote angles. |
+| 17 | All three choices of interior angle pair have sum below π. |
+| 18 | A strict side inequality implies the corresponding strict opposite-angle inequality. |
+| 19 | The opposite-angle inequality implies the strict side inequality. |
+| 20 | All three strict triangle inequalities hold for a noncollinear triangle. |
+| 21 | An interior point on a segment from B to the open opposite edge yields both the shorter two-leg path and the larger included angle. The incidence witness encodes strict interior. |
+| 22 | The numbered theorem constructs a noncollinear triangle realizing three prescribed positive lengths under all three strict inequalities. `triangle_lengths_satisfy_inequalities` proves necessity in the same coordinate model for the positive-area case. |
+| 23 | On the specified ray AB a second nonzero ray makes the given angle. |
+| 24 | For matching arms, a larger included angle implies a larger base. |
+| 25 | For matching arms, a larger base implies a larger included angle. |
+| 26 | Either the included side or either opposite side may be given. The theorem yields all three side equalities and the remaining angle. |
+| 27 | Equal alternate angles imply nonintersection over **all real** line parameters. Turn signs select the alternate rays. |
+| 28 | Either the corresponding-angle equality or the same-side supplementary condition implies full-line nonintersection. |
+| 29 | From full-line nonintersection and the alternate-side condition, obtains both angle equalities and the supplementary sum. |
+| 30 | Distinct lines parallel to a common line are parallel and share no point. Distinctness is explicit because affine parallelism allows coincident lines. |
+| 31 | Constructs a distinct second point on a parallel through the external point and proves nonintersection. |
+| 32 | Both the exterior-angle sum and the sum of all three interior angles are explicit. |
+| 33 | For nonzero AB and C outside its support, equal segment length and same-ray direction imply equal connectors, affine parallelism, and the explicit exclusion of every common point of AC and BD. The auxiliary metric lemma also handles coincident supports. |
+| 34 | For the general parallelogram generated by two edge vectors, gives both opposite side pairs, both opposite angle pairs and both halves of the area along BC. |
+| 35 | Arbitrary real shear preserves area on a common base, encoding any upper side on the opposite parallel. |
+| 36 | Equal base norms and a shared strip give equal areas, including reversed base enumeration. Base origins are suppressed by translation invariance. |
+| 37 | Two apexes displaced along a parallel give equal triangle areas on the same base. |
+| 38 | Allows distinct base origins, equal base lengths in either orientation, and distinct apexes on the upper parallel. |
+| 39 | Equal areas and a common-side sign condition imply the apex displacement is a multiple of the common base. This also covers coincident apexes. |
+| 40 | The same conclusion holds for equal, separately positioned bases on the common baseline. |
+| 41 | The parallelogram is twice the triangle area for any apex displacement along the upper parallel. |
+| 42 | On the prescribed rays a nonzero second edge retains the angle and makes the target triangle area. Its two edge vectors determine the parallelogram. |
+| 43 | The two off-diagonal complements have equal area. The diagonal division is parameterized by the same fraction in both edge directions. |
+| 44 | The given segment stays fixed; the adjacent vertex realizes both a separately prescribed angle and the triangle’s area. |
+| 45 | The witness realizes the prescribed angle and the unsigned shoelace area of a finite cyclic boundary. The geometric interpretation assumes a simple polygon in boundary order. The proved area equality is within that shoelace representation. Equivalence with a separately defined polygon measure is outside the theorem’s scope. |
+| 46 | Constructs two vertices, certifies three further side lengths against AB, all four right angles, and area AB². |
+| 47 | The right-angle hypothesis yields equality of the hypotenuse square area with the sum of the leg-square areas, using the square-area definition from I.46. |
+| 48 | Conversely, equality of those square areas implies that the included angle is π/2. |
