@@ -25,3 +25,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 9](book-i/9.html) — Bisect an angle.
 
 [Proposition 10](book-i/10.html) — Bisect a segment.
+
+[Proposition 11](book-i/11.html) — Erect a perpendicular.

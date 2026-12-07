@@ -8,3 +8,4 @@ import Euclid.BookI.Prop07
 import Euclid.BookI.Prop08
 import Euclid.BookI.Prop09
 import Euclid.BookI.Prop10
+import Euclid.BookI.Prop11
