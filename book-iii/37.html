@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book III.37 · Euclid’s Elements</title>
+<link rel="stylesheet" href="../elements.css">
+<header>Euclid’s Elements in Lean</header>
+<main><article><section>
+  <small>Book III · Proposition 37</small><h1>Recognize a tangent by its length</h1>
+  <blockquote>If a point be taken outside a circle and from the point there fall on the circle two straight lines, if one of them cut the circle, and the other fall on it, and if further the rectangle contained by the whole of the straight line which cuts the circle and the straight line intercepted on it outside between the point and the convex circumference be equal to the square on the straight line which falls on the circle, the straight line which falls on it will touch the circle.</blockquote>
+  <small><a href="https://www.claymath.org/library/historical/euclid/files/elem.3.37.html">Heath’s translation</a></small>
+  <p>Start with a secant from P. A line from P to a boundary point touches the circle exactly when the squared length equals PA × PB.</p>
+  <a href="../Euclid/BookIII/Prop37.lean">Read the Lean proof</a>
+</section><figure>
+  <svg id="diagram" role="img" aria-label="Recognize a tangent by its length"></svg>
+  <figcaption><h2>Compare the tangent and another contact</h2>
+    <label>Boundary point T <select id="candidate"><option value="tangent">Tangent contact</option><option value="other">Other boundary point</option></select></label>
+    <fieldset aria-label="Diagram controls"></fieldset><output></output>
+  </figcaption>
+</figure></article><nav><a href="36.html">← Book III.36</a></nav></main>
+<script type="module" src="secant-power.js"></script>
+</html>
