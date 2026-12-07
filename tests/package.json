@@ -1,6 +1,6 @@
 {
   "name": "euclid-diagram-checks",
   "private": true,
-  "scripts": { "test": "node diagram.cjs && node transfer.cjs && node cut.cjs && node sas.cjs && node isosceles.cjs && node equal-angles.cjs && node unique-apex.cjs && node sss.cjs && node angle-bisector.cjs && node segment-bisector.cjs && node erect-perpendicular.cjs && node drop-perpendicular.cjs && node linear-pair.cjs && node supplementary-rays.cjs" },
+  "scripts": { "test": "node diagram.cjs && node transfer.cjs && node cut.cjs && node sas.cjs && node isosceles.cjs && node equal-angles.cjs && node unique-apex.cjs && node sss.cjs && node angle-bisector.cjs && node segment-bisector.cjs && node erect-perpendicular.cjs && node drop-perpendicular.cjs && node linear-pair.cjs && node supplementary-rays.cjs && node vertical-angles.cjs" },
   "devDependencies": { "playwright": "1.58.2" }
 }

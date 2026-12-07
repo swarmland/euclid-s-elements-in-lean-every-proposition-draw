@@ -33,3 +33,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 13](book-i/13.html) — Angles on a straight line.
 
 [Proposition 14](book-i/14.html) — When two rays form a line.
+
+[Proposition 15](book-i/15.html) — Vertical angles.
