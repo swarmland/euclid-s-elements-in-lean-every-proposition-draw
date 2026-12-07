@@ -51,3 +51,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 22](book-i/22.html) — Construct a triangle from three lengths.
 
 [Proposition 23](book-i/23.html) — Copy an angle onto a given ray.
+
+[Proposition 24](book-i/24.html) — Compare two triangles with matching arms.
