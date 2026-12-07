@@ -171,3 +171,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.16](book-iii/16.html) — Draw a tangent at the end of the diameter.
 
 [Proposition III.17](book-iii/17.html) — Construct a tangent from an exterior point.
+
+[Proposition III.18](book-iii/18.html) — Check the tangent against the contact radius.
