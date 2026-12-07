@@ -20,3 +20,4 @@ import Euclid.BookI.Prop19
 import Euclid.BookI.Prop20
 import Euclid.BookI.Prop21
 import Euclid.BookI.Prop22
+import Euclid.BookI.Prop23
