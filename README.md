@@ -85,3 +85,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 39](book-i/39.html) — Recover the apex parallel from equal areas.
 
 [Proposition 40](book-i/40.html) — Find the parallel through equal-area apexes.
+
+[Proposition 41](book-i/41.html) — Double a triangle’s area with a parallelogram.
