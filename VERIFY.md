@@ -155,3 +155,9 @@ The build completed 2473 jobs. The tracked Lean source scan found zero unfinishe
 'Euclid.BookI.construct_triangle_of_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Euclid.BookI.triangle_lengths_satisfy_inequalities' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+## Polygon area and triangle fans
+
+In `c92edd96f7e356fe5b9712fa59e24d159e722913`, `polygonArea_fan` checks that translating every cyclic wedge to any chosen center preserves the absolute signed area sum. When each translated wedge has nonnegative orientation, `polygonArea_eq_triangle_fan` equates the shoelace area used in I.45 and II.14 with the sum of the corresponding `triangleArea` terms.
+
+A fresh build completed 2476 jobs. The project axiom checker accepted all 122 imported Euclid declarations. Both fan theorems reported exactly `[propext, Classical.choice, Quot.sound]`.
