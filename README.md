@@ -3,6 +3,8 @@ Euclid's Elements in Lean, every proposition drawn: A browsable Euclid pairing H
 
 ## Book I
 
+[Browse all 48 propositions](book-i/contents.html).
+
 [Proposition 1](index.html) constructs an equilateral triangle on a given segment.
 Run `python3 -m http.server` in the repository and open the printed address to explore the construction.
 
