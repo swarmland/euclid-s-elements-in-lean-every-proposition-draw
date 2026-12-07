@@ -29,6 +29,7 @@ const assert = require("node:assert/strict");
       for (const length of [ae,ad,radius]) assert.ok(Math.abs(length-pq)<1e-4);
       console.log("PASS E inside AB, AE = AD = PQ = radius", {fraction,cross,ae,ad,pq,radius});
     }
+    await page.locator("#point-E").waitFor({state:"attached"});
     await check();
     for (const [i,frac] of [[1,.2],[2,.93],[5,.18]]) {
       const box=await inputs.nth(i).boundingBox();
