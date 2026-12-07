@@ -205,3 +205,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.33](book-iii/33.html) — Construct a segment with a prescribed angle.
 
 [Proposition III.34](book-iii/34.html) — Cut a prescribed-angle segment from a circle.
+
+[Proposition III.35](book-iii/35.html) — Compare products of intersecting chord portions.
