@@ -8,8 +8,8 @@ open scoped Affine Real RealInnerProductSpace
 
 noncomputable section
 
-local instance : Fact (Module.finrank ℝ Plane = 2) := ⟨by simp [Plane]⟩
-local instance : Module.Oriented ℝ Plane (Fin 2) := ⟨planeOrientation⟩
+local instance prop21PlaneDimension : Fact (Module.finrank ℝ Plane = 2) := ⟨by simp [Plane]⟩
+local instance prop21PlaneOrientation : Module.Oriented ℝ Plane (Fin 2) := ⟨planeOrientation⟩
 
 /-- Vertices on the same open side of a common chord give equal inscribed angles. -/
 theorem prop21 {o a p q b : Plane} {r : ℝ}
