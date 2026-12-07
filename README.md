@@ -161,3 +161,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.11](book-iii/11.html) — Extend the center line to internal tangency.
 
 [Proposition III.12](book-iii/12.html) — Find the external contact between the centers.
+
+[Proposition III.13](book-iii/13.html) — Distinguish tangency from crossing.
