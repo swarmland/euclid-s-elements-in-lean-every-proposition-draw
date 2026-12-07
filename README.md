@@ -21,3 +21,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 7](book-i/7.html) — One apex on each side.
 
 [Proposition 8](book-i/8.html) — Three sides fix the angle.
+
+[Proposition 9](book-i/9.html) — Bisect an angle.
