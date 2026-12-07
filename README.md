@@ -23,3 +23,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition 8](book-i/8.html) — Three sides fix the angle.
 
 [Proposition 9](book-i/9.html) — Bisect an angle.
+
+[Proposition 10](book-i/10.html) — Bisect a segment.
