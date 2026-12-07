@@ -143,3 +143,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.2](book-iii/2.html) — Trace a chord inside the circle.
 
 [Proposition III.3](book-iii/3.html) — Bisect a chord at right angles.
+
+[Proposition III.4](book-iii/4.html) — Compare two intersecting chords.
