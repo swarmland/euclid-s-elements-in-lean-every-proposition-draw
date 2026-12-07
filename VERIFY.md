@@ -143,3 +143,15 @@ The table compares each exported theorem with the Heath enunciation on its reade
 | 46 | Constructs two vertices, certifies three further side lengths against AB, all four right angles, and area AB². |
 | 47 | The right-angle hypothesis yields equality of the hypotenuse square area with the sum of the leg-square areas, using the square-area definition from I.46. |
 | 48 | Conversely, equality of those square areas implies that the included angle is π/2. |
+
+## I.22 equivalence follow-up
+
+The full equivalence was checked from a fresh clone of `4de59d61af2cdadc620a6ed9eabc0697df8c74a1`. The numbered theorem states that positive lengths admit a positive-determinant triangle exactly when all three strict inequalities hold. `construct_triangle_of_lengths` preserves the constructive implication, and `triangle_lengths_satisfy_inequalities` supplies the converse in those same coordinates.
+
+The build completed 2473 jobs. The tracked Lean source scan found zero unfinished-proof markers. The kernel reports:
+
+```text
+'Euclid.BookI.prop22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.construct_triangle_of_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Euclid.BookI.triangle_lengths_satisfy_inequalities' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
