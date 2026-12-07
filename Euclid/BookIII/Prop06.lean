@@ -6,7 +6,7 @@ namespace Euclid.BookIII
 open Euclid.BookI Metric AffineIsometryEquiv
 
 /-- III.6: two positive-radius circles with a unique common point have different centers. -/
-theorem (o p : Plane) (r s : ℝ) (hr : 0 < r ∧ 0 < s)
+theorem prop06 (o p : Plane) (r s : ℝ) (hr : 0 < r ∧ 0 < s)
     (ht : ∃! q : Plane, q ∈ sphere o r ∧ q ∈ sphere p s) : o ≠ p := by
   rintro rfl
   obtain ⟨q, ⟨hq₁,hq₂⟩, hunique⟩ := ht
