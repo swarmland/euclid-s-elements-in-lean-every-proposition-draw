@@ -49,3 +49,8 @@ export function report(text) {
 export function circle([x,y],radius) {
   element("circle",{cx:x,cy:y,r:radius,fill:"none",stroke:"#80a99a"});
 }
+export function angleDegrees(p,vertex,q) {
+  const x=p[0]-vertex[0], y=p[1]-vertex[1];
+  const u=q[0]-vertex[0], v=q[1]-vertex[1];
+  return Math.atan2(Math.abs(x*v-y*u),x*u+y*v)*180/Math.PI;
+}
