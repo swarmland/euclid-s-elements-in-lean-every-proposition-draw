@@ -191,3 +191,5 @@ With Elan installed, run `lake exe cache get` and `lake build` to check the Lean
 [Proposition III.26](book-iii/26.html) — Compare arcs made by equal angles.
 
 [Proposition III.27](book-iii/27.html) — Compare angles made by equal arcs.
+
+[Proposition III.28](book-iii/28.html) — Compare the arcs cut by equal chords.
