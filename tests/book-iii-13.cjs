@@ -3,6 +3,9 @@ const testProposition = require("./book-ii-page.cjs");
 const {length} = require("./measure.cjs");
 
 testProposition(13, async page => {
+  const heath = page.getByRole("link", {name: "Heath’s translation"});
+  assert.equal(await heath.getAttribute("href"),
+    "https://www.claymath.org/library/historical/euclid/files/elem.3.13.html");
   const configuration = page.getByRole("combobox", {name: "Configuration"});
   const [radiusA, radiusB] = await page.getByRole("slider").all();
   async function check(mode) {
